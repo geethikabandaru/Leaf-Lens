@@ -1,0 +1,129 @@
+
+[2026-01-28 21:29:37.831172] Predict: Pea (41.61%)
+After Correction: Pea (41.61%)
+
+[2026-01-28 21:30:29.611482] Predict: Nooni (54.12%)
+After Correction: Amruta_Balli (54.12%)
+
+[2026-01-28 21:33:49.010220] Predict: Nooni (54.12%)
+After Correction: Amruta_Balli (54.12%)
+
+[2026-01-28 21:35:43.565070] Predict: Ashoka (97.22%)
+After Correction: Ashoka (97.22%)
+
+[2026-01-29 19:25:07.613614] Predict: Nooni (54.12%)
+After Correction: Amruta_Balli (54.12%)
+
+[2026-01-29 19:27:14.529224] Predict: Ashoka (97.22%)
+After Correction: Ashoka (97.22%)
+
+[2026-01-29 19:28:39.983341] Predict: Astma_weed (98.31%)
+After Correction: Astma_weed (98.31%)
+
+[2026-01-29 20:53:58.720723] Predict: Doddapatre (98.96%)
+After Correction: Doddapatre (98.96%)
+
+[2026-01-29 21:03:29.981833] Predict: Curry_Leaf (99.28%)
+After Correction: Curry_Leaf (99.28%)
+
+[2026-02-10 20:46:37.528237] Predict: Nooni (54.12%)
+After Correction: Amruta_Balli (54.12%)
+
+[2026-02-10 20:54:05.128313] Predict: Aloevera (4.99%)
+After Correction: Aloevera (4.99%)
+
+[2026-02-10 20:59:41.510552] Predict: Amruta_Balli (92.36%)
+After Correction: Amruta_Balli (92.36%)
+
+[2026-02-10 21:00:43.526804] Predict: Aloevera (90.34%)
+After Correction: Aloevera (90.34%)
+
+[2026-02-10 21:01:01.540569] Predict: Aloevera (90.34%)
+After Correction: Aloevera (90.34%)
+
+[2026-02-10 21:01:16.246647] Predict: Astma_weed (70.47%)
+After Correction: Astma_weed (70.47%)
+
+[2026-02-10 21:01:51.059748] Predict: Drumstick (91.43%)
+After Correction: Drumstick (91.43%)
+
+[2026-02-10 22:05:17.396735] Predict: Ashoka (97.22%)
+After Correction: Ashoka (97.22%)
+
+[2026-02-10 22:05:59.829109] Predict: Drumstick (99.74%)
+After Correction: Drumstick (99.74%)
+
+[2026-02-10 22:23:06.539281] Predict: Mango (99.69%)
+After Correction: Mango (99.69%)
+
+[2026-02-10 22:23:37.133835] Predict: Mango (99.73%)
+After Correction: Mango (99.73%)
+
+[2026-02-10 22:27:31.627642] Predict: Mango (91.83%)
+After Correction: Mango (91.83%)
+
+[2026-02-10 22:28:41.823959] Predict: Amla (99.99%)
+After Correction: Amla (99.99%)
+
+[2026-02-10 22:29:33.072187] Predict: Gasagase (96.97%)
+After Correction: Gasagase (96.97%)
+
+[2026-02-10 22:30:10.295334] Predict: Gasagase (99.54%)
+After Correction: Gasagase (99.54%)
+
+[2026-02-10 22:46:58.989327] Predict: Gasagase (95.71%)
+After Correction: Gasagase (95.71%)
+
+[2026-02-10 23:00:47.396901] Predict: Mango (99.69%)
+After Correction: Mango (99.69%)
+
+[2026-02-11 11:43:57.056594] Predict: Nooni (54.12%)
+After Correction: Amruta_Balli (55.12%)
+
+[2026-02-11 11:44:59.939336] Predict: Amruta_Balli (99.89%)
+After Correction: Amruta_Balli (99.89%)
+
+[2026-02-11 11:45:41.917065] Predict: Ashoka (97.22%)
+After Correction: Ashoka (97.22%)
+
+[2026-02-11 11:46:36.714158] Predict: Lemon_grass (92.98%)
+After Correction: Lemon_grass (92.98%)
+
+[2026-02-11 11:47:05.479061] Predict: Lemon_grass (98.45%)
+After Correction: Lemon_grass (98.45%)
+
+[2026-02-11 11:47:54.752222] Predict: Coriender (99.82%)
+After Correction: Coriender (99.82%)
+
+[2026-02-11 11:48:47.385666] Predict: Coriender (99.99%)
+After Correction: Coriender (99.99%)
+
+[2026-02-11 11:49:43.260330] Predict: Common rue(naagdalli) (99.19%)
+After Correction: Common rue(naagdalli) (99.19%)
+
+[2026-02-11 12:01:34.864701] Predict: Common rue(naagdalli) (99.19%)
+After Correction: Common rue(naagdalli) (99.19%)
+
+[2026-02-11 12:02:41.129945] Predict: Amruta_Balli (99.97%)
+After Correction: Amruta_Balli (99.97%)
+
+[2026-02-11 12:03:32.538149] Predict: Amruta_Balli (99.97%)
+After Correction: Amruta_Balli (99.97%)
+
+[2026-02-11 12:04:04.520598] Predict: Ashoka (97.22%)
+After Correction: Ashoka (97.22%)
+
+[2026-02-11 19:23:27.761027] Predict: Aloevera (99.52%)
+After Correction: Aloevera (99.52%)
+
+[2026-02-11 19:32:20.546901] Predict: Aloevera (99.52%)
+After Correction: Aloevera (99.52%)
+
+[2026-02-11 19:35:46.149923] Predict: Aloevera (99.52%)
+After Correction: Aloevera (99.52%)
+
+[2026-02-11 21:17:32.514746] Predict: Aloevera (99.52%)
+After Correction: Aloevera (99.52%)
+
+[2026-02-11 21:22:28.476630] Predict: Aloevera (99.52%)
+After Correction: Aloevera (99.52%)
