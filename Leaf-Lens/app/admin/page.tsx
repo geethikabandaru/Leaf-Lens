@@ -55,7 +55,7 @@ export default function AdminDashboard() {
   const fetchUsers = async (email: string, password: string) => {
     setLoading(true)
     try {
-      const response = await fetch('http://localhost:5000/admin/users', {
+      const response = await fetch('http://127.0.0.1:5000/admin/users', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -86,7 +86,7 @@ export default function AdminDashboard() {
 
     setUpdatingUser(user.email)
     try {
-      const response = await fetch('http://localhost:5000/admin/update-user', {
+      const response = await fetch('http://127.0.0.1:5000/admin/update-user', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

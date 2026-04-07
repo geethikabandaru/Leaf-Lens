@@ -1070,7 +1070,7 @@ export default function IdentifyPage() {
       // Also translate the plant name
       let translatedName = plantData.plantName
       try {
-        const nameRes = await axios.post('http://localhost:5000/translate', {
+        const nameRes = await axios.post('http://127.0.0.1:5000/translate', {
           content: { name: originalInfo.plantName || plantData.plantName },
           language: language
         })
@@ -1163,7 +1163,7 @@ export default function IdentifyPage() {
   const generateTTSAsync = async (info: PlantInfo, lang: string) => {
     try {
       setGeneratingTTS(true)
-      const res = await axios.post('http://localhost:5000/tts', {
+      const res = await axios.post('http://127.0.0.1:5000/tts', {
         info: info,
         language: lang,
       }, {
@@ -1696,7 +1696,7 @@ export default function IdentifyPage() {
 
           setLoading(true);
 
-          const res = await axios.post('http://localhost:5000/identify', formData);
+          const res = await axios.post('http://127.0.0.1:5000/identify', formData);
           const data: PlantData = {
             ...res.data,
             imageUrl: res.data.imageUrl || '',

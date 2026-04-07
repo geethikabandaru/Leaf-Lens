@@ -486,7 +486,7 @@ export default function ResultPage() {
 
     try {
       setAudioLoading(true)
-      const res = await fetch("http://localhost:5000/tts", {
+      const res = await fetch("http://127.0.0.1:5000/tts", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ language: currentLanguage, info: infoWithName }),
@@ -541,7 +541,7 @@ export default function ResultPage() {
       filtered.unshift(entry)
       localStorage.setItem("plantHistory", JSON.stringify(filtered))
 
-      const response = await fetch("http://localhost:5000/save_history", {
+      const response = await fetch("http://127.0.0.1:5000/save_history", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ email, password, plant_data: entry }),

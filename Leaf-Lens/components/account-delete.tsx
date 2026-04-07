@@ -60,30 +60,30 @@ export function AccountDeleteSection() {
     try {
       setIsChecking(true)
       const email = localStorage.getItem("email")
-      
-      await axios.post("http://localhost:5000/delete_account", {
+
+      await axios.post("http://127.0.0.1:5000/delete_account", {
         email,
         password,
         confirmation: "DELETE"
       })
-      
+
       setIsChecking(false)
       setIsDeleting(false)
       setShowSuccess(true)
-      
+
       toast({
         title: "Account deleted successfully",
         description: "Your account and all associated data have been removed",
       })
-      
+
       setTimeout(() => {
         setShowSuccess(false)
         setIsModalOpen(false)
-        
+
         localStorage.removeItem("email")
         localStorage.removeItem("password")
         localStorage.removeItem("userId")
-        
+
         setTimeout(() => {
           router.push("/")
         }, 300)
@@ -103,14 +103,14 @@ export function AccountDeleteSection() {
 
   const overlayVariants = {
     hidden: { opacity: 0 },
-    visible: { 
+    visible: {
       opacity: 1,
       transition: {
         duration: 0.2,
         when: "beforeChildren"
       }
     },
-    exit: { 
+    exit: {
       opacity: 0,
       transition: {
         duration: 0.2,
@@ -120,13 +120,13 @@ export function AccountDeleteSection() {
   }
 
   const modalVariants = {
-    hidden: { 
+    hidden: {
       opacity: 0,
       scale: 0.9,
       y: 20
     },
-    visible: { 
-      opacity: 1, 
+    visible: {
+      opacity: 1,
       scale: 1,
       y: 0,
       transition: {
@@ -135,7 +135,7 @@ export function AccountDeleteSection() {
         bounce: 0.2
       }
     },
-    exit: { 
+    exit: {
       opacity: 0,
       scale: 0.95,
       transition: {
@@ -145,11 +145,11 @@ export function AccountDeleteSection() {
   }
 
   const successVariants = {
-    hidden: { 
+    hidden: {
       scale: 0.8,
       opacity: 0
     },
-    visible: { 
+    visible: {
       scale: 1,
       opacity: 1,
       transition: {
@@ -158,7 +158,7 @@ export function AccountDeleteSection() {
         bounce: 0.4
       }
     },
-    exit: { 
+    exit: {
       scale: 0.8,
       opacity: 0,
       transition: {
@@ -221,8 +221,8 @@ export function AccountDeleteSection() {
                 <div className="mx-auto h-16 w-16 flex items-center justify-center rounded-full bg-green-100 dark:bg-green-800/30 mb-4">
                   <motion.div
                     initial={{ scale: 0, rotate: -180 }}
-                    animate={{ 
-                      scale: 1, 
+                    animate={{
+                      scale: 1,
                       rotate: 0,
                       transition: {
                         type: "spring",
@@ -241,9 +241,9 @@ export function AccountDeleteSection() {
                     >
                       <motion.path
                         initial={{ pathLength: 0 }}
-                        animate={{ 
+                        animate={{
                           pathLength: 1,
-                          transition: { 
+                          transition: {
                             delay: 0.3,
                             duration: 0.5,
                             type: "spring",
@@ -284,7 +284,7 @@ export function AccountDeleteSection() {
                     <X className="h-5 w-5" />
                   </button>
                 </div>
-                
+
                 <div className="p-6">
                   <div className="mb-6">
                     <div className="bg-destructive/10 text-destructive p-3 rounded-lg text-sm flex items-start gap-2 mb-4">
@@ -292,18 +292,18 @@ export function AccountDeleteSection() {
                       <div>
                         <p className="font-medium mb-1">Warning: This action cannot be undone</p>
                         <p>
-                          Deleting your account will permanently remove all your data, including identification history, 
+                          Deleting your account will permanently remove all your data, including identification history,
                           saved plants, and personal information from our systems.
                         </p>
                       </div>
                     </div>
-                    
+
                     {error && (
                       <div className="bg-red-50 dark:bg-red-900/20 border border-red-100 dark:border-red-800/30 text-red-600 dark:text-red-400 p-3 rounded-lg text-sm mb-4">
                         {error}
                       </div>
                     )}
-                    
+
                     <div className="space-y-4">
                       <div className="space-y-2">
                         <Label htmlFor="password" className="text-destructive font-medium">
@@ -321,25 +321,25 @@ export function AccountDeleteSection() {
                           />
                         </div>
                       </div>
-                      
+
                       <div className="flex items-start space-x-2 mt-4">
-                        <Checkbox 
-                          id="confirm" 
-                          checked={confirmation} 
+                        <Checkbox
+                          id="confirm"
+                          checked={confirmation}
                           onCheckedChange={(checked) => setConfirmation(checked as boolean)}
                           className="data-[state=checked]:bg-destructive data-[state=checked]:border-destructive mt-1"
                         />
-                        <Label 
-                          htmlFor="confirm" 
+                        <Label
+                          htmlFor="confirm"
                           className="text-sm font-normal leading-relaxed"
                         >
-                          I understand that deleting my account will permanently remove all my data 
+                          I understand that deleting my account will permanently remove all my data
                           and this action cannot be undone.
                         </Label>
                       </div>
                     </div>
                   </div>
-                  
+
                   <div className="flex justify-end gap-3">
                     <Button
                       variant="outline"

@@ -47,7 +47,7 @@ export default function SettingsPage() {
       setEmail(storedEmail)
       
       try {
-        const res = await axios.post('http://localhost:5000/login', {
+        const res = await axios.post('http://127.0.0.1:5000/login', {
           email: storedEmail,
           password: storedPassword
         })
@@ -77,7 +77,7 @@ export default function SettingsPage() {
     
     try {
       const storedPassword = localStorage.getItem("password")
-      await axios.post('http://localhost:5000/update_profile', {
+      await axios.post('http://127.0.0.1:5000/update_profile', {
         email,
         password: storedPassword,
         username: name
@@ -110,7 +110,7 @@ export default function SettingsPage() {
     setIsUpdating(true)
     
     try {
-      await axios.post('http://localhost:5000/change_password', {
+      await axios.post('http://127.0.0.1:5000/change_password', {
         email,
         current_password: currentPassword,
         new_password: newPassword
@@ -140,7 +140,7 @@ export default function SettingsPage() {
     setIsUpdating(true)
     
     try {
-      await axios.post('http://localhost:5000/update_settings', {
+      await axios.post('http://127.0.0.1:5000/update_settings', {
         email,
         password: localStorage.getItem("password"),
         settings: {

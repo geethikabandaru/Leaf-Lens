@@ -11,7 +11,7 @@ export async function translateText(content: Record<string, any>, targetLang: st
 
     console.log("Sending for translation:", { content, targetLang })
 
-    const response = await fetch("http://localhost:5000/translate", {
+    const response = await fetch("http://127.0.0.1:5000/translate", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",

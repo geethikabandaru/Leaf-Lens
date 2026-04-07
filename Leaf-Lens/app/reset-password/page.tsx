@@ -69,7 +69,7 @@ export default function ResetPasswordPage() {
 
   const validateToken = async (token: string) => {
     try {
-      const response = await axios.post("http://localhost:5000/validate_token", { token })
+      const response = await axios.post("http://127.0.0.1:5000/validate_token", { token })
       setTokenValid(true)
     } catch (error) {
       console.error("Token validation error:", error)
@@ -97,7 +97,7 @@ export default function ResetPasswordPage() {
     setError("")
     
     try {
-      const response = await axios.post("http://localhost:5000/reset_password", {
+      const response = await axios.post("http://127.0.0.1:5000/reset_password", {
         token,
         new_password: password
       })

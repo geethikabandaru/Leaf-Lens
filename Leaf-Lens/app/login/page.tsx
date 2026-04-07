@@ -50,8 +50,8 @@ export default function LoginPage() {
     setLoading(true)
 
     try {
-      console.log("Sending request to:", "http://localhost:5000/login")
-      const response = await fetch("http://localhost:5000/login", {
+      console.log("Sending request to:", "http://127.0.0.1:5000/login")
+      const response = await fetch("http://127.0.0.1:5000/login", {
         method: "POST",
         headers: {
           "Content-Type": "application/json"
@@ -82,7 +82,7 @@ export default function LoginPage() {
     } catch (err: any) {
       console.error("Login error:", err)
       if (err.message && err.message.includes('fetch')) {
-        setError("Unable to connect to the server. Please ensure the backend is running at http://localhost:5000")
+        setError("Unable to connect to the server. Please ensure the backend is running at http://127.0.0.1:5000")
       } else {
         setError(`Error: ${err.message || "Something went wrong. Please try again."}`)
       }

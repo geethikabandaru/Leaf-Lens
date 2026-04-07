@@ -42,7 +42,7 @@ export default function ForgotPasswordPage() {
     setIsSubmitting(true)
     
     try {
-      await axios.post("http://localhost:5000/request_reset", { email })
+      await axios.post("http://127.0.0.1:5000/request_reset", { email })
       setIsSubmitted(true)
     } catch (error: any) {
       setError(

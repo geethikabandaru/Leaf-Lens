@@ -82,13 +82,13 @@ function FeedbackContent() {
         formData.append("rating", rating.toString())
         formData.append("screenshot", screenshot)
         
-        await axios.post("http://localhost:5000/submit_feedback", formData, {
+        await axios.post("http://127.0.0.1:5000/submit_feedback", formData, {
           headers: {
             "Content-Type": "multipart/form-data"
           }
         })
       } else {
-        await axios.post("http://localhost:5000/submit_feedback", {
+        await axios.post("http://127.0.0.1:5000/submit_feedback", {
           name,
           email,
           feedbackType,

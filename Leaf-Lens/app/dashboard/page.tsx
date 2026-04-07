@@ -96,7 +96,7 @@ function DashboardContent() {
         return
       }
 
-      const res = await axios.post('http://localhost:5000/get_history', {
+      const res = await axios.post('http://127.0.0.1:5000/get_history', {
         email,
         password,
       })
@@ -110,7 +110,7 @@ function DashboardContent() {
               ? '/placeholder.svg'
               : item.imageUrl.startsWith('http')
                 ? item.imageUrl
-                : `http://localhost:5000${item.imageUrl.startsWith('/') ? '' : '/'}${item.imageUrl}`
+                : `http://127.0.0.1:5000${item.imageUrl.startsWith('/') ? '' : '/'}${item.imageUrl}`
           }
           
           const entry: HistoryEntry = {
@@ -150,7 +150,7 @@ function DashboardContent() {
       const email = localStorage.getItem('email')
       const password = localStorage.getItem('password')
 
-      await axios.post('http://localhost:5000/delete_entry', {
+      await axios.post('http://127.0.0.1:5000/delete_entry', {
         email,
         password,
         entry_id: entryId,
@@ -173,7 +173,7 @@ function DashboardContent() {
       const email = localStorage.getItem('email')
       const password = localStorage.getItem('password')
 
-      await axios.post('http://localhost:5000/clear_history', {
+      await axios.post('http://127.0.0.1:5000/clear_history', {
         email,
         password,
       })
